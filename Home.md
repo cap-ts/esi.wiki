@@ -1,12 +1,12 @@
 
-[![Version npm](https://img.shields.io/npm/v/esi-cap.svg)](https://www.npmjs.com/package/esi-cap)
+[![Version npm](https://img.shields.io/npm/v/@cap-ts/esi.svg)](https://www.npmjs.com/package/@cap-ts/esi)
 
-# ESI-CAP
+# @cap-ts/esi
 **Remote Service Integration for SAP CAP Applications (Node.js)**
 
 ## 📦 About
 
-`esi-cap` is an API package for **Enterprise System Integration** based on [SAP CAP (SAP Cloud Application Programming Model)](https://cap.cloud.sap/docs/). It streamlines communication with remote systems and provides native support for service associations, requiring minimal configuration to achieve out-of-the-box connectivity.
+`@cap-ts/esi` is an API package for **Enterprise System Integration** based on [SAP CAP (SAP Cloud Application Programming Model)](https://cap.cloud.sap/docs/). It streamlines communication with remote systems and provides native support for service associations, requiring minimal configuration to achieve out-of-the-box connectivity.
 
 ## 🧰 Requirements & Setup
 
@@ -17,7 +17,7 @@ Explore our [sample application](https://github.com/SAP-code-world/esi-cap_sampl
 The package is available on npm and can be installed as follows:
 
 ```bash
-npm install esi-cap@latest
+npm install @cap-ts/esi@latest
 ```
 
 ## API Reference
@@ -51,7 +51,7 @@ Provides a suite of generic utility functions to support common development task
 
 ```js
 const { cds } = require('@sap/cds');
-const { esi, utils } = require('esi-cap');
+const { esi, utils } = require('@cap-ts/esi');
 
 // impl usage
 const srvImpl = cds.service.impl(esi.impl.RemoteService);
@@ -77,7 +77,7 @@ const merged = utils.json.merge({ a: 1 }, { b: 2 });                    // { a: 
 
 We welcome your feedback, feature requests, and bug reports!
 
-Submit an issue via our [GitHub Issues Tracker](https://github.com/SAP-code-world/esi-cap/issues). Community feedback are appreciated and help shape the project’s evolution.
+Submit an issue via our [GitHub Issues Tracker](https://github.com/@cap-ts/esi/issues). Community feedback are appreciated and help shape the project’s evolution.
 
 ## 📄 License
 
